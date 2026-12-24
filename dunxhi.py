@@ -2,8 +2,8 @@
 #!/usr/bin/env python3
 # ============================================================
 # DUNXHI MUSIC DOWNLOADER
-# VERSION 3.0 | PREMIUM TERMUX EDITION
-# Developer: DUNXHI
+# VERSION 3.0 | PREMIUM PYTHON EDITION
+# Developer: @dun.xhi
 # ============================================================
 
 import os
@@ -86,7 +86,7 @@ def banner():
                 "[bold white]MUSIC DOWNLOADER[/bold white]\n"
                 "[dim]PREMIUM AUDIO EXPERIENCE[/dim]\n\n"
                 f"[cyan]VERSION {VERSION}[/cyan]  "
-                "[white]|[/white]  [green]TERMUX[/green]"
+                "[white]|[/white]  [green]PYTHON ‹𝟹[/green]"
             ),
             border_style="bright_cyan",
             padding=(1, 3)
@@ -139,7 +139,7 @@ def main_menu():
     return Prompt.ask(
         "[bold cyan]DUNXHI[/bold cyan] Select",
         choices=["0", "1", "2", "3", "4", "5"],
-        default="1"
+        default="ᶻ 𝗓 𐰁"
     )
 
 
