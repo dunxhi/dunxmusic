@@ -136,11 +136,12 @@ def main_menu():
         )
     )
 
-    return Prompt.ask(
-        "[bold cyan]🜲[/bold cyan] Select :꣓",
-        choices=["0", "1", "2", "3", "4", "5"],
-        default="✿"
-    )
+return Prompt.ask(
+    "[bold bright_green]root@dunxhi[/bold bright_green]"
+    "[bold white]:~$[/bold white]",
+    choices=["0", "1", "2", "3", "4", "5"],
+    default="1"
+)
 
 
 # ================= URL VALIDATION =================
