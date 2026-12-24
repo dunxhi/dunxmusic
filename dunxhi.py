@@ -137,9 +137,9 @@ def main_menu():
     )
 
     return Prompt.ask(
-        "[bold cyan]DUNXHI[/bold cyan] Select",
+        "[bold cyan]🜲[/bold cyan] Select :꣓",
         choices=["0", "1", "2", "3", "4", "5"],
-        default="ᶻ 𝗓 𐰁"
+        default="✿"
     )
 
 
