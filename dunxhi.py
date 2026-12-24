@@ -138,7 +138,7 @@ def main_menu():
 
     return Prompt.ask(
          "[bold bright_green]root@dunxhi[/bold bright_green]"
-         "[bold white]:~$[/bold white]",
+         "[bold white]~$[/bold white]",
 
     )
 
