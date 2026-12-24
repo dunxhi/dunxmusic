@@ -135,14 +135,12 @@ def main_menu():
             border_style="bright_cyan"
         )
     )
-
 return Prompt.ask(
     "[bold bright_green]root@dunxhi[/bold bright_green]"
     "[bold white]:~$[/bold white]",
     choices=["0", "1", "2", "3", "4", "5"],
     default="1"
 )
-
 
 # ================= URL VALIDATION =================
 
